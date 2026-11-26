@@ -1,5 +1,9 @@
 # Funniest Forecast for a City That Isn't
 
+[![make.fun](https://make.fun/badge/u-eager-stork-81-9647-funniest-forecast-for-a-city-2a8769cf.svg)](https://make.fun)
+[![rank](https://make.fun/badge/u-eager-stork-81-9647-funniest-forecast-for-a-city-2a8769cf/Dungkrawww/u-eager-stork-81-9647-funniest-forecast-for-a-city-2a8769cf/rank.svg)](https://make.fun)
+[![reward](https://make.fun/badge/u-eager-stork-81-9647-funniest-forecast-for-a-city-2a8769cf/Dungkrawww/u-eager-stork-81-9647-funniest-forecast-for-a-city-2a8769cf/reward.svg)](https://make.fun)
+
 Entry for the make.fun competition "Funniest Forecast for a City That Isn't" ($2 in USDC).
 
 The entry line (99 characters):
